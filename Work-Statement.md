@@ -13,8 +13,18 @@ This could include:
 
 ## Scope of Work
 The work of the CG includes:
+* Be a reimagined group that has its own purpose and goals outside of WAI
+* Create and maintain a repository of community-built resources that complement, but are separate from, WAI
+* Be a group of active participants that are continually contributing to resources
+* Vet and highlight external resources that relate to and support this groups resources
+* Be available to W3C Working Groups to assist in writing specifications
 
 Explicitly out of scope for the CG is:
+* Developing accessibility standards
+* Providing/conducting accessibility evaluations
+* Vetting existing external resources for the soul purpose of listing those resources on a "accessibility topic" page. 
+* Being an open forum for accessibility questions from the community (there is an existing WAI Interest Group for this)
+* Being a direct continuation of EOWG
 
 ## Approach
 
