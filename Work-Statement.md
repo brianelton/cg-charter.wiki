@@ -1,4 +1,4 @@
-# Advancing Accessibility Resources Community Group Work Statement
+# Advancing Accessibility Resources Community Group [working name]
 
 ## Status
 
