@@ -1,6 +1,9 @@
 # Enhancing Accessibility Resources Community Group [working name]
 
 ## Status
+Working Draft
+* this Community Group is not yet open, so this statement is reflecting the current ongoing work to form the group.  
+* this is open for ideas, edits and improvements to help shape this new Community Group.
 
 ## Objective
 To engage and empower accessibility professionals to advance the W3C [WAI](https://www.w3.org/WAI/) mission through community driven initiatives.
