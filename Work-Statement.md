@@ -1,4 +1,4 @@
-# Enhancing Accessibility Resources Community Group [working name]
+# Advancing Accessibility Resources Community Group [working name]
 
 ## Status
 Working Draft
