@@ -17,7 +17,7 @@ The work of the CG includes:
 * Create and maintain a repository of community-built resources that complement, but are separate from, WAI
 * Be a group of active participants that are continually contributing to resources
 * Vet and highlight external resources that relate to and support this groups resources
-* Be available to W3C Working Groups to assist in writing specifications
+* Be available to W3C Working Groups and Task Forces to assist in writing specifications and resources
 
 Explicitly out of scope for the CG is:
 * Developing accessibility standards
@@ -27,6 +27,8 @@ Explicitly out of scope for the CG is:
 * Being a direct continuation of EOWG
 
 ## Approach
+* Maintain a repository of resources
+* Create and maintain a social media presence
 
 ## Communication
 
