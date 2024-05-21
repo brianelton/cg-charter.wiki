@@ -3,7 +3,7 @@
 ## Status
 Working Draft
 * this Community Group is not yet open, so this statement is reflecting the current ongoing work to form the group.  
-* this is open for ideas, edits and improvements to help shape this new Community Group.
+* this Work Statement is open for ideas, edits and improvements to help shape this new Community Group.
 
 ## Objective
 To engage and empower accessibility professionals to advance the W3C [WAI](https://www.w3.org/WAI/) mission through community driven initiatives.
@@ -34,8 +34,26 @@ Explicitly out of scope for the CG is:
 * Create and maintain a social media presence
 
 ## Communication
+The communications of the [official name] Community Group are publicly visible. Communication mechanisms include:
+* Community Group homepage (link TBD);
+* Publicly archived mailing list (link TBD);
+* Public [GitHub](link TBD) and [Wiki](link TBD) spaces;
+* Public minutes (on the wiki and email list);
+* Other types as needed
 
 ## Participation
+To join the [official name] Community Group, individuals must create a [W3C account](https://www.w3.org/accounts/request). Please note, however, that [W3C Membership](https://www.w3.org/community/about/faq/#is-w3c-membership-required-to-participate-in-a-community-or-business-group) is not required to join a Community Group.
 
+Participants are expected to actively contribute to the work of the community group, including:
+* Attend group meetings, generally [bi-weekly], to share and report ongoing work efforts of the members and workstreams;
+* Engage in and complete agreed upon work in between meetings to move projects forward;
+* Remain current on the working group mailing list and respond in a timely manner to postings;
+
+If you are interested in learning more about the [official name] Community Group or have any questions regarding its work, contact the community group Chairs.
+
+Current participants in the [[official name] Community Group](link TBD)
 
 ## Facilitation
+Based on input from the Community Group, the Chairs set the meeting agenda, lead meetings, determine consensus, and are the primary guides to the Community Group.
+
+Chairs: [Kris Anne Kinney](link TBD), ETS; [Brian Elton](link TBD), TPGi
