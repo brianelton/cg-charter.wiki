@@ -29,13 +29,13 @@ Explicitly out of scope for the CG is:
 * Being an open forum for accessibility questions from the community (there is an existing WAI Interest Group for this)
 * Being a direct continuation of EOWG
 
-## Approach
+## Proposed Approach
 * The community group would maintain a repository of resources, most likely in GitHub to allow for easy collaboration
   * The community group participants would be in work streams, with a work stream lead and work stream contributors
   * The work streams would be determined by community group participants, based on interest to create new accessibility resources (generally one work stream per resource being developed)
 * The community group would create and maintain its own social media presence to highlight its work and any related WAI resources
 
-## Communication
+## Proposed Communication
 The communications of the [official name] Community Group are publicly visible. Communication mechanisms include:
 * Community Group homepage (link TBD);
 * Publicly archived mailing list (link TBD);
