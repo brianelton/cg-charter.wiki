@@ -30,8 +30,10 @@ Explicitly out of scope for the CG is:
 * Being a direct continuation of EOWG
 
 ## Approach
-* Maintain a repository of resources
-* Create and maintain a social media presence
+* The community group would maintain a repository of resources, most likely in GitHub to allow for easy collaboration
+** The community group participants would be in work streams, with a work stream lead and work stream contributors
+** The work streams would be determined by community group participants, based on interest to create new accessibility resources (generally one work stream per resource being developed)
+* The community group would create and maintain its own social media presence to highlight its work and any related WAI resources
 
 ## Communication
 The communications of the [official name] Community Group are publicly visible. Communication mechanisms include:
