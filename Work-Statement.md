@@ -14,7 +14,7 @@ This could include:
 * Developing community group resources that compliment the existing resources on the WAI website
 * Acting as a resource for W3C Working Groups
 
-## Scope of Work
+## Scope of Work (proposed)
 The work of the CG includes:
 * Being a reimagined group that has its own purpose and goals outside of WAI
 * Creating and maintaining a repository of community-built resources that complement, but are separate from, WAI
@@ -29,13 +29,13 @@ Explicitly out of scope for the CG is:
 * Being an open forum for accessibility questions from the community (there is an existing WAI Interest Group for this)
 * Being a direct continuation of EOWG
 
-## Proposed Approach
-* The community group would maintain a repository of resources, most likely in GitHub to allow for easy collaboration
-  * The community group participants would be in work streams, with a work stream lead and work stream contributors
-  * The work streams would be determined by community group participants, based on interest to create new accessibility resources (generally one work stream per resource being developed)
-* The community group would create and maintain its own social media presence to highlight its work and any related WAI resources
+## Approach (proposed)
+* The community group maintains a repository of resources, in GitHub to allow for easy collaboration
+  * The community group participants contribute in work streams, with a work stream lead and work stream contributors
+  * The work streams are determined by community group participants, based on interest to create new accessibility resources (generally one work stream per resource being developed)
+* The community group maintains its own social media presence to highlight its work and any related WAI resources
 
-## Proposed Communication
+## Communication (proposed)
 The communications of the [official name] Community Group are publicly visible. Communication mechanisms include:
 * Community Group homepage (link TBD);
 * Publicly archived mailing list (link TBD);
