@@ -16,8 +16,8 @@ This could include:
 
 ## Scope of Work (proposed)
 The work of the CG includes:
-* Being a reimagined group that has its own purpose and goals outside of WAI
-* Creating and maintaining a repository of community-built resources that complement, but are separate from, WAI
+* ~~Being a reimagined group that has its own purpose and goals outside of WAI~~
+* Creating and maintaining a repository of community-built resources that complement~~, but are separate from,~~ WAI
 * Being a group of active participants that are continually contributing to resources
 * Vetting and highlighting external resources that relate to and support this groups resources
 * Being available to W3C Working Groups and Task Forces to assist in writing specifications and resources
