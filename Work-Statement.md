@@ -10,8 +10,8 @@ To engage and empower accessibility professionals to advance the W3C [WAI](https
 
 This could include:
 
+* Developing community group resources that complement the existing resources on the WAI website
 * Creating new outreach efforts to highlight content on the WAI website
-* Developing community group resources that compliment the existing resources on the WAI website
 * Acting as a resource for W3C Working Groups
 
 ## Scope of Work (proposed)
